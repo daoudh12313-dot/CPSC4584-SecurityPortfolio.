@@ -1,9 +1,9 @@
 Prepared by: Maplewood SOC dynamic-analysis team
-Sample    : pharma_check (the same file you analyzed)
+Sample: pharma_check (the same file you analyzed)
 Environment: isolated Linux VM, generic Ubuntu 22.04 image, no pharmacy data
               present, all outbound traffic logged and BLOCKED
-Run       : one run, 120 seconds
-Report ID : d548080cf2
+Run: one run, 120 seconds
+Report ID: d548080cf2
 TIMELINE (seconds after start)
 [+000.01]  execve      ./pharma_check
 [+000.01]  openat      /tmp/.pharma.pid  O_WRONLY|O_CREAT  -> created, wrote process ID
